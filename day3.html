@@ -1,0 +1,141 @@
+<script>
+
+// 1. Even or Odd Without %
+let num1 = 8;
+
+if ((num1 & 1) === 0) {
+  console.log("Even");
+} else {
+  console.log("Odd");
+}
+
+
+// 2. Reverse a Number
+let num2 = 1234;
+let reverse1 = 0;
+
+while (num2 > 0) {
+  let digit = num2 - parseInt(num2 / 10) * 10;
+
+  reverse1 = reverse1 * 10 + digit;
+
+  num2 = parseInt(num2 / 10);
+}
+
+console.log(reverse1);
+
+
+// 3. Count Digits
+let num3 = 56789;
+let count = 0;
+
+while (num3 > 0) {
+  count++;
+
+  num3 = parseInt(num3 / 10);
+}
+
+console.log(count);
+
+
+// 4. Sum of Digits
+let num4 = 123;
+let sum = 0;
+
+while (num4 > 0) {
+  let digit = num4 - parseInt(num4 / 10) * 10;
+
+  sum = sum + digit;
+
+  num4 = parseInt(num4 / 10);
+}
+
+console.log(sum);
+
+
+// 5. Palindrome Number
+let num5 = 121;
+
+let original = num5;
+let reverse2 = 0;
+
+while (num5 > 0) {
+  let digit = num5 - parseInt(num5 / 10) * 10;
+
+  reverse2 = reverse2 * 10 + digit;
+
+  num5 = parseInt(num5 / 10);
+}
+
+if (original === reverse2) {
+  console.log(true);
+} else {
+  console.log(false);
+}
+
+
+// 6. Numbers Divisible by 3 and 5
+for (let i = 1; i <= 50; i++) {
+  if (i % 3 === 0 && i % 5 === 0) {
+    console.log(i);
+  }
+}
+
+
+// 7. Largest Among 3 Numbers
+let a1 = 10;
+let b1 = 50;
+let c1 = 30;
+
+if (a1 > b1 && a1 > c1) {
+  console.log(a1);
+} else if (b1 > a1 && b1 > c1) {
+  console.log(b1);
+} else {
+  console.log(c1);
+}
+
+
+// 8. Factorial
+let num6 = 5;
+
+let fact = 1;
+
+for (let i = 1; i <= num6; i++) {
+  fact = fact * i;
+}
+
+console.log(fact);
+
+
+// 9. Prime Number
+let num7 = 7;
+
+let isPrime = true;
+
+if (num7 <= 1) {
+  isPrime = false;
+}
+
+for (let i = 2; i < num7; i++) {
+  if (num7 % i === 0) {
+    isPrime = false;
+    break;
+  }
+}
+
+console.log(isPrime);
+
+
+// 10. Swap Without Third Variable
+let a2 = 10;
+let b2 = 20;
+
+a2 = a2 + b2;
+b2 = a2 - b2;
+a2 = a2 - b2;
+
+console.log(a2);
+console.log(b2);
+
+</script>

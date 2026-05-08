@@ -1,0 +1,268 @@
+<script>
+
+// 1. Swap Two Numbers
+let a = 10;
+let b = 20;
+
+a = a + b;
+b = a - b;
+a = a - b;
+
+console.log(a);
+console.log(b);
+
+
+// 2. Sum of Array Elements
+let arr1 = [1, 2, 3, 4, 5];
+
+let sum = 0;
+
+for (let i = 0; i < arr1.length; i++) {
+  sum = sum + arr1[i];
+}
+
+console.log(sum);
+
+
+// 3. Count Even Numbers in Array
+let arr2 = [1, 2, 3, 4, 6];
+
+let evenCount = 0;
+
+for (let i = 0; i < arr2.length; i++) {
+
+  if (arr2[i] % 2 === 0) {
+    evenCount++;
+  }
+}
+
+console.log(evenCount);
+
+
+// 4. Factorial
+let num1 = 5;
+
+let fact = 1;
+
+for (let i = 1; i <= num1; i++) {
+  fact = fact * i;
+}
+
+console.log(fact);
+
+
+// 5. Prime Number
+let num2 = 7;
+
+let isPrime = true;
+
+if (num2 <= 1) {
+  isPrime = false;
+}
+
+for (let i = 2; i < num2; i++) {
+
+  if (num2 % i === 0) {
+    isPrime = false;
+    break;
+  }
+}
+
+console.log(isPrime);
+
+
+// 6. Fibonacci Series
+let n = 10;
+
+let first = 0;
+let second = 1;
+
+console.log(first);
+console.log(second);
+
+for (let i = 3; i <= n; i++) {
+
+  let next = first + second;
+
+  console.log(next);
+
+  first = second;
+  second = next;
+}
+
+
+// 7. Second Largest Number
+let arr3 = [10, 50, 30, 90, 70];
+
+let largest = arr3[0];
+let secondLargest = arr3[0];
+
+for (let i = 0; i < arr3.length; i++) {
+
+  if (arr3[i] > largest) {
+
+    secondLargest = largest;
+    largest = arr3[i];
+
+  } else if (
+    arr3[i] > secondLargest &&
+    arr3[i] !== largest
+  ) {
+
+    secondLargest = arr3[i];
+  }
+}
+
+console.log(secondLargest);
+
+
+// 8. Remove Duplicate Elements
+let arr4 = [1, 2, 2, 3, 4, 4, 5];
+
+let unique = [];
+
+for (let i = 0; i < arr4.length; i++) {
+
+  let found = false;
+
+  for (let j = 0; j < unique.length; j++) {
+
+    if (arr4[i] === unique[j]) {
+      found = true;
+    }
+  }
+
+  if (found === false) {
+
+    unique[unique.length] = arr4[i];
+  }
+}
+
+console.log(unique);
+
+
+// 9. Count Total Characters
+let str1 = "hello";
+
+let charCount = 0;
+
+while (str1[charCount] !== undefined) {
+  charCount++;
+}
+
+console.log(charCount);
+
+
+// 10. Count Total Words
+let sentence = "I love JavaScript";
+
+let wordCount = 1;
+
+for (let i = 0; sentence[i] !== undefined; i++) {
+
+  if (sentence[i] === " ") {
+    wordCount++;
+  }
+}
+
+console.log(wordCount);
+
+
+// 11. Convert String to Uppercase
+let str2 = "hello";
+
+let upper = "";
+
+for (let i = 0; str2[i] !== undefined; i++) {
+
+  let code = str2.charCodeAt(i);
+
+  if (code >= 97 && code <= 122) {
+
+    upper += String.fromCharCode(code - 32);
+
+  } else {
+
+    upper += str2[i];
+  }
+}
+
+console.log(upper);
+
+
+// 12. Maximum Number in Array
+let arr5 = [10, 40, 90, 20];
+
+let max = arr5[0];
+
+for (let i = 1; i < arr5.length; i++) {
+
+  if (arr5[i] > max) {
+    max = arr5[i];
+  }
+}
+
+console.log(max);
+
+
+// 13. Reverse Array
+let arr6 = [1, 2, 3, 4, 5];
+
+let reversed = [];
+
+let index = 0;
+
+for (let i = arr6.length - 1; i >= 0; i--) {
+
+  reversed[index] = arr6[i];
+
+  index++;
+}
+
+console.log(reversed);
+
+
+// 14. Armstrong Number
+let num3 = 153;
+
+let temp = num3;
+
+let armstrong = 0;
+
+while (temp > 0) {
+
+  let digit = temp % 10;
+
+  armstrong =
+    armstrong +
+    (digit * digit * digit);
+
+  temp = parseInt(temp / 10);
+}
+
+if (armstrong === num3) {
+  console.log("Armstrong");
+} else {
+  console.log("Not Armstrong");
+}
+
+
+// 15. Missing Number in Array
+let arr7 = [1, 2, 3, 5];
+
+let total = 0;
+let expected = 0;
+
+for (let i = 0; i < arr7.length; i++) {
+
+  total = total + arr7[i];
+}
+
+for (let i = 1; i <= 5; i++) {
+
+  expected = expected + i;
+}
+
+console.log(expected - total);
+
+</script>

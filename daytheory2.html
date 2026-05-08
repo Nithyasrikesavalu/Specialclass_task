@@ -1,0 +1,98 @@
+<script>
+
+// 1
+if (0) {
+  console.log("Yes");
+} else {
+  console.log("No");
+}
+// Output: No
+
+
+// 2
+if ("") {
+  console.log("A");
+} else {
+  console.log("B");
+}
+// Output: B
+
+
+// 3
+if ("0") {
+  console.log("True");
+} else {
+  console.log("False");
+}
+// Output: True
+
+
+// 4
+// Falsy value:
+console.log(null);
+
+
+// 5
+// Truthy value:
+console.log("false");
+
+
+// 6
+if (undefined) {
+  console.log("A");
+} else {
+  console.log("B");
+}
+// Output: B
+
+
+// 7
+if (NaN) {
+  console.log("Yes");
+} else {
+  console.log("No");
+}
+// Output: No
+
+
+// 8
+if ([]) {
+  console.log("Array");
+} else {
+  console.log("Empty");
+}
+// Output: Array
+
+
+// 9
+if ({}) {
+  console.log("Object");
+} else {
+  console.log("Nothing");
+}
+// Output: Object
+
+
+// 10
+// Only falsy values:
+console.log(0, "", null, undefined, NaN);
+
+
+// 11
+if (false || "hello") {
+  console.log("Yes");
+} else {
+  console.log("No");
+}
+// Output: Yes
+
+
+// 12
+if (true && 0) {
+  console.log("A");
+} else {
+  console.log("B");
+}
+// Output: B
+
+</script>

@@ -1,0 +1,75 @@
+<script>
+
+// Task 1
+const user = {
+  name: "John",
+  age: null,
+  email: undefined,
+  phone: ""
+};
+
+function checkEmptyFields(obj) {
+  for (let key in obj) {
+    if (
+      obj[key] === null ||
+      obj[key] === undefined ||
+      obj[key] === ""
+    ) {
+      console.log(`${key} is empty or missing`);
+    }
+  }
+}
+
+checkEmptyFields(user);
+
+
+// Task 2
+const price = "10";
+const quantity = "3";
+
+const total = Number(price) + Number(quantity);
+
+console.log(total);
+
+
+// Task 3
+for (let i = 1; i <= 3; i++) {
+  setTimeout(() => {
+    console.log(i);
+  }, i * 1000);
+}
+
+
+// Task 4
+let isLoggedIn = true;
+
+function checkAccess() {
+  if (isLoggedIn) {
+    let userStatus = false;
+    console.log("inside:", userStatus);
+  }
+
+  console.log("outside:", isLoggedIn);
+}
+
+checkAccess();
+
+
+// Task 5
+function makeCounter() {
+  let count = 0;
+
+  return function () {
+    count++;
+    console.log(count);
+  };
+}
+
+const c1 = makeCounter();
+const c2 = makeCounter();
+
+c1();
+c1();
+c2();
+
+</script>

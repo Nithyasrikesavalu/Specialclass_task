@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>JavaScript Functions Interview</title>
+</head>
+
+<body>
+
+  <h1>JavaScript Functions – Interview Answers</h1>
+
+  <script>
+
+    // 1. What is a Function?
+    // Definition:
+    // Function is a reusable block of code
+    // used to perform a specific task.
+
+    function greet() {
+      console.log("Hello");
+    }
+
+    greet();
+
+
+
+    // 2. Function Declaration vs Function Expression
+
+    // Function Declaration:
+    // Function created using function keyword.
+    // It is hoisted.
+
+    function add(a, b) {
+      return a + b;
+    }
+
+    console.log(add(10, 20));
+
+
+    // Function Expression:
+    // Function stored inside variable.
+    // It is not fully hoisted.
+
+    const sub = function (a, b) {
+      return a - b;
+    };
+
+    console.log(sub(20, 10));
+
+
+
+    // 3. Arrow Function
+
+    // Definition:
+    // Short syntax for writing functions.
+
+    const multiply = (a, b) => {
+      return a * b;
+    };
+
+    console.log(multiply(2, 3));
+
+
+
+    // 4. Normal Function vs Arrow Function
+
+    // Normal Function:
+    // Has own 'this' keyword.
+
+    function normal() {
+      console.log("Normal Function");
+    }
+
+    normal();
+
+
+    // Arrow Function:
+    // Does not have own 'this'.
+
+    const arrow = () => {
+      console.log("Arrow Function");
+    };
+
+    arrow();
+
+
+
+    // 5. Callback Function
+
+    // Definition:
+    // Function passed as argument
+    // to another function.
+
+    function display(name) {
+      console.log(name);
+    }
+
+    function process(callback) {
+      callback("John");
+    }
+
+    process(display);
+
+
+
+    // 6. Higher Order Function
+
+    // Definition:
+    // Function that accepts another
+    // function or returns a function.
+
+    function operation(callback) {
+      callback();
+    }
+
+    operation(function () {
+      console.log("Higher Order Function");
+    });
+
+
+
+    // 7. Pure Function
+
+    // Definition:
+    // Same input gives same output.
+    // Does not modify external data.
+
+    function sum(a, b) {
+      return a + b;
+    }
+
+    console.log(sum(5, 5));
+
+
+
+    // 8. Recursive Function
+
+    // Definition:
+    // Function that calls itself.
+
+    function count(num) {
+
+      if (num === 0) {
+        return;
+      }
+
+      console.log(num);
+
+      count(num - 1);
+    }
+
+    count(5);
+
+
+
+    // 9. Parameters vs Arguments
+
+    // Parameters:
+    // Variables inside function definition.
+
+    // Arguments:
+    // Actual values passed to function.
+
+    function total(a, b) {
+      console.log(a + b);
+    }
+
+    total(10, 20);
+
+
+
+    // 10. return Keyword
+
+    // Definition:
+    // return sends value back from function.
+
+    function square(num) {
+      return num * num;
+    }
+
+    console.log(square(4));
+
+
+
+    // 11. Function Without Return
+
+    // Definition:
+    // If function does not return anything,
+    // JavaScript returns undefined.
+
+    function test() {}
+
+    console.log(test());
+
+
+
+    // 12. Function Hoisting
+
+    // Definition:
+    // Function declarations move to top
+    // during execution.
+
+    hello();
+
+    function hello() {
+      console.log("Hoisting");
+    }
+
+
+
+    // 13. Anonymous Function
+
+    // Definition:
+    // Function without name.
+
+    const demo = function () {
+      console.log("Anonymous Function");
+    };
+
+    demo();
+
+
+
+    // 14. IIFE
+
+    // Definition:
+    // Immediately Invoked Function Expression
+    // runs immediately after creation.
+
+    (function () {
+      console.log("IIFE");
+    })();
+
+
+
+    // 15. forEach vs map
+
+    // forEach:
+    // Used for iteration.
+    // Does not return new array.
+
+    let arr1 = [1, 2, 3];
+
+    arr1.forEach((item) => {
+      console.log(item);
+    });
+
+
+    // map:
+    // Used for transformation.
+    // Returns new array.
+
+    let arr2 = [1, 2, 3];
+
+    let result = arr2.map((item) => {
+      return item * 2;
+    });
+
+    console.log(result);
+
+  </script>
+
+</body>
+
+</html>

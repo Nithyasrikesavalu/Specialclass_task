@@ -1,0 +1,109 @@
+<script>
+
+// 1. Check Even or Odd
+let num = 7;
+
+if (num % 2 === 0) {
+  console.log("Even");
+} else {
+  console.log("Odd");
+}
+
+
+// 2. Positive, Negative, or Zero
+let num2 = -5;
+
+if (num2 > 0) {
+  console.log("Positive");
+} else if (num2 < 0) {
+  console.log("Negative");
+} else {
+  console.log("Zero");
+}
+
+
+// 3. Greater Number Between Two Values
+let a = 10;
+let b = 20;
+
+if (a > b) {
+  console.log(a);
+} else {
+  console.log(b);
+}
+
+
+// 4. Check Voting Eligibility
+let age = 20;
+let hasID = true;
+
+if (age >= 18 && hasID) {
+  console.log("Eligible to vote");
+} else {
+  console.log("Not eligible");
+}
+
+
+// 5. Simple Calculator
+let number1 = 10;
+let number2 = 5;
+let operator = "+";
+
+if (operator === "+") {
+  console.log(number1 + number2);
+} else if (operator === "-") {
+  console.log(number1 - number2);
+} else if (operator === "*") {
+  console.log(number1 * number2);
+} else if (operator === "/") {
+  console.log(number1 / number2);
+}
+
+
+// 6. Print Numbers 1 to 10
+for (let i = 1; i <= 10; i++) {
+  console.log(i);
+}
+
+
+// 7. Print Even Numbers 1 to 20
+for (let i = 1; i <= 20; i++) {
+  if (i % 2 === 0) {
+    console.log(i);
+  }
+}
+
+
+// 8. Sum of Numbers from 1 to N
+let n = 5;
+let sum = 0;
+
+for (let i = 1; i <= n; i++) {
+  sum += i;
+}
+
+console.log(sum);
+
+
+// 9. Multiplication Table
+let tableNum = 5;
+
+for (let i = 1; i <= 10; i++) {
+  console.log(tableNum + " x " + i + " = " + tableNum * i);
+}
+
+
+// 10. Largest Among Three Numbers
+let x = 10;
+let y = 25;
+let z = 15;
+
+if (x > y && x > z) {
+  console.log(x);
+} else if (y > x && y > z) {
+  console.log(y);
+} else {
+  console.log(z);
+}
+
+</script>
